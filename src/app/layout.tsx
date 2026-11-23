@@ -21,7 +21,7 @@ const corpo = Inter({
 const SITE = "https://visiteprado.com.br";
 const TITULO = "Visite Prado — praias, falésias e baleias no sul da Bahia";
 const DESCRICAO =
-  "Guia de Prado, na Costa das Baleias: as falésias coloridas, a cachoeira do Tororão, o banco de areia de Corumbau e a temporada de baleias-jubarte. Guia independente, com informação de quem conhece a região.";
+  "Guia independente de Prado, na Costa das Baleias: falésias coloridas, Praia do Tororão, Corumbau, Cumuruxatiba e temporada de baleias-jubarte na Bahia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -49,17 +49,24 @@ export const metadata: Metadata = {
     siteName: "Visite Prado",
     title: TITULO,
     description: DESCRICAO,
+    images: [{ url: "/hero/falesia.webp", width: 1200, height: 630, alt: "Falésias do Prado — Costa das Baleias, Bahia" }],
   },
   twitter: {
     card: "summary_large_image",
     title: TITULO,
     description: DESCRICAO,
+    images: ["/hero/falesia.webp"],
   },
   robots: {
     index: true,
     follow: true,
   },
   // tela cheia quando adicionado à tela de início (manifest em src/app/manifest.ts)
+  manifest: "/manifest.json",
+  icons: {
+    icon: "/icon-192.png",
+    apple: "/icon-192.png",
+  },
   appleWebApp: { capable: true, title: "Visite Prado", statusBarStyle: "default" },
 };
 
@@ -116,6 +123,7 @@ export default function RootLayout({
           Ir para o conteúdo
         </a>
         {children}
+        <Script src="/pwa.js" strategy="afterInteractive" />
         {/* rastreio próprio + passo de 1 toque antes do WhatsApp — arquivo único servido pelo allancandido.com */}
         <Script src="https://allancandido.com/r.js" data-site="visiteprado" strategy="afterInteractive" />
         {/* chat de atendimento — widget único servido pelo allancandido.com (substitui o Dify) */}
