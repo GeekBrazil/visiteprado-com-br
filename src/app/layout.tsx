@@ -49,13 +49,22 @@ export const metadata: Metadata = {
     siteName: "Visite Prado",
     title: TITULO,
     description: DESCRICAO,
-    images: [{ url: "/hero/falesia.webp", width: 1200, height: 630, alt: "Falésias do Prado — Costa das Baleias, Bahia" }],
+    images: [
+      {
+        url: "https://visiteprado.com.br/og-visiteprado.jpg?v=20261126",
+        secureUrl: "https://visiteprado.com.br/og-visiteprado.jpg?v=20261126",
+        type: "image/jpeg",
+        width: 1200,
+        height: 630,
+        alt: "Falésias do Prado — Costa das Baleias, Bahia",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: TITULO,
     description: DESCRICAO,
-    images: ["/hero/falesia.webp"],
+    images: ["https://visiteprado.com.br/og-visiteprado.jpg?v=20261126"],
   },
   robots: {
     index: true,
