@@ -25,6 +25,9 @@ const DESCRICAO =
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
+  verification: {
+    google: "YU0ujbo_elyRU96K6136GQ0MsdJkAaUg6GAJVFTUiWs",
+  },
   title: {
     default: TITULO,
     template: "%s · Visite Prado",
