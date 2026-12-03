@@ -173,21 +173,26 @@ export default function HeroCamadas() {
         {/* --- Base: impressa sobre a areia, na frente de tudo --- */}
         <div className="livro-camada livro-base">
           <div className="mx-auto flex w-full max-w-6xl flex-col px-6 pt-[clamp(1.75rem,6vh,3.5rem)] lg:px-8">
-            {/* tinta cheia, não tinta-2: a areia molhada é clara e viva, e o
-                texto compete com a textura de marola */}
-            <p className="medida text-lg leading-relaxed text-tinta">
-              Prado guarda o paredão de areia mais fotografado da Costa das
-              Baleias, uma cachoeira que cai direto na praia e um banco de areia
-              que aparece só quando a maré permite.
-            </p>
+            <div className="max-w-2xl rounded-2xl bg-gradient-to-b from-areia/20 via-areia/50 to-areia/85 p-6 backdrop-blur-[2px] border border-areia-3/30 sm:p-8">
+              {/* tinta cheia, não tinta-2: a areia molhada é clara e viva, e o
+                  texto compete com a textura de marola */}
+              <p className="medida text-lg leading-relaxed text-tinta font-medium">
+                Prado guarda o paredão de areia mais fotografado da Costa das
+                Baleias, uma cachoeira que cai direto na praia e um banco de areia
+                que aparece só quando a maré permite.
+              </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a href="#destinos" className="btn btn-primario">
-                Ver as praias
-              </a>
-              <a href="#mapa" className="btn btn-secundario">
-                Abrir o mapa
-              </a>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href="#destinos" className="btn btn-primario">
+                  Ver as praias
+                </a>
+                <a
+                  href="#mapa"
+                  className="btn btn-secundario bg-areia/60 backdrop-blur-sm border-tinta/30 hover:bg-areia/90"
+                >
+                  Abrir o mapa
+                </a>
+              </div>
             </div>
           </div>
         </div>

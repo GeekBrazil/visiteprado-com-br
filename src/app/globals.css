@@ -470,8 +470,11 @@ select:focus-visible,
 
 .livro-frente .livro-folha {
   /* topo exato no corte; sangria só nos lados e embaixo (a camada sobe com a
-     rolagem e sem essa folga apareceria o fundo no rodapé do hero) */
+     rolagem e sem essa folga apareceria o fundo no rodapé do hero).
+     Suavização de 14px na borda superior elimina a linha de emenda entre o mar e o banco de areia. */
   inset: var(--corte) -2.5% -16% -2.5%;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 14px, black 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 14px, black 100%);
 }
 
 .livro-frente img {
