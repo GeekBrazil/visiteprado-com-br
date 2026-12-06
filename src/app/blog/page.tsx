@@ -46,7 +46,7 @@ export default function BlogPage() {
               <span className="text-xl sm:text-2xl font-black text-white leading-none">
                 VisitePrado<span className="text-amber-400">.</span>
               </span>
-              <span className="text-[9px] font-mono font-bold tracking-wider text-amber-200/60 uppercase mt-0.5">
+              <span className="text-[13px] font-mono font-bold tracking-wider text-amber-200/60 uppercase mt-0.5">
                 Blog &amp; Destinos
               </span>
             </div>
@@ -65,7 +65,7 @@ export default function BlogPage() {
       <BlogAdminIngestion />
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-        <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[10px] sm:text-xs font-black tracking-widest uppercase">
+        <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[13px] sm:text-xs font-black tracking-widest uppercase">
           <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
           Costa das Baleias · Sul da Bahia
         </span>
@@ -96,10 +96,10 @@ export default function BlogPage() {
                   </div>
                 )}
                 <div className="flex items-center gap-2 mb-2">
-                  <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/20">
+                  <span className="text-[13px] font-bold px-2.5 py-0.5 rounded-full bg-amber-400/10 text-amber-300 border border-amber-400/20">
                     {article.category}
                   </span>
-                  <span className="text-[11px] text-amber-200/50 font-mono">
+                  <span className="text-[13px] text-amber-200/50 font-mono">
                     {new Date(article.publishedAt).toLocaleDateString("pt-BR")}
                   </span>
                 </div>

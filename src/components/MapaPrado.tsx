@@ -119,16 +119,16 @@ export default function MapaPrado() {
 
         const partes = [
           `<strong style="font-size:14px;display:block;line-height:1.3">${escapar(lugar.nome)}</strong>`,
-          `<span style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:${cor}">${escapar(lugar.tipo)}</span>`,
+          `<span style="font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:${cor}">${escapar(lugar.tipo)}</span>`,
         ];
         if (lugar.descricao) {
           partes.push(
-            `<p style="margin:6px 0 0;font-size:12px;line-height:1.5">${escapar(lugar.descricao)}</p>`
+            `<p style="margin:6px 0 0;font-size:14px;line-height:1.5">${escapar(lugar.descricao)}</p>`
           );
         }
         if (lugar.site) {
           partes.push(
-            `<a href="${escapar(lugar.site)}" target="_blank" rel="noopener noreferrer" style="font-size:12px;display:inline-block;margin-top:6px">Site oficial</a>`
+            `<a href="${escapar(lugar.site)}" target="_blank" rel="noopener noreferrer" style="font-size:14px;display:inline-block;margin-top:6px">Site oficial</a>`
           );
         }
 

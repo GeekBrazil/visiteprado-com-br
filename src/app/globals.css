@@ -1,4 +1,17 @@
 @import "tailwindcss";
+
+/* Escala Tipográfica Legível — Piso Mínimo 13px + Ampliação Proporcional */
+@theme inline {
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.6;
+  --text-lg: 1.1875rem;
+  --text-lg--line-height: 1.5;
+}
+
 @import "leaflet/dist/leaflet.css";
 
 /* ============================================================
@@ -115,7 +128,7 @@ body::before {
 /* Olho / eyebrow — versalete com traço */
 .olho {
   font-family: var(--font-sans);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.19em;
   text-transform: uppercase;
@@ -569,7 +582,7 @@ select:focus-visible,
 .leaflet-control-attribution {
   background: color-mix(in srgb, var(--color-areia) 88%, transparent);
   color: var(--color-tinta-3);
-  font-size: 10px;
+  font-size: 13px;
 }
 
 .leaflet-control-attribution a {
